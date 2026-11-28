@@ -586,7 +586,7 @@ export const siteData = {
       organization: "College years",
       period: "During undergraduate studies",
       description:
-        "Tutored students part-time during college, building an early foundation in explaining concepts and supporting learning.",
+        "Provided part-time private tutoring during and after my undergraduate studies, helping students understand challenging concepts.",
       type: "education",
     },
     {
