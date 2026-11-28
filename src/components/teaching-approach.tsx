@@ -41,7 +41,7 @@ export function TeachingApproach() {
 
         <Reveal className="mt-6 border-t border-line-strong pt-5">
           <p className="max-w-250 font-editorial text-[clamp(17px,1.6vw,21px)] italic leading-[1.55] text-[#c5d4ce]">
-            {siteData.sections.philosophy.softwareStatement}
+            &quot;{siteData.sections.philosophy.softwareStatement}&quot; <span className="font-bold text-mint"> - Abhijit Ghosh</span>
           </p>
         </Reveal>
       </div>

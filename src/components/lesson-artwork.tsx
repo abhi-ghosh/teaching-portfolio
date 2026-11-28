@@ -64,20 +64,43 @@ export function LessonArtwork({ art }: { art: Lesson["art"] }) {
     );
   }
 
-  if (art === "pronouns") {
+  if (art === "adjectives") {
     return (
-      <svg className={artworkClass} viewBox="0 0 400 220" fill="none" role="img" aria-label="Sentence diagram showing pronouns replacing nouns">
-        <rect x="48" y="35" width="304" height="150" rx="14" fill={panel} stroke={stroke} strokeWidth="2" />
-        <text x="73" y="65" fill={stroke} fontSize="10" letterSpacing="2">SENTENCE TRANSFORMATION</text>
-        <path d="M73 80h254" stroke={border} strokeWidth="1.5" />
-        <text x="78" y="112" fill={pale} fontSize="17" fontFamily="Georgia,serif">Maria</text>
-        <path d="M148 106h47m-7-6 7 6-7 6" stroke={stroke} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-        <rect x="207" y="88" width="112" height="35" rx="8" fill="rgba(101,208,193,0.12)" stroke={stroke} />
-        <text x="263" y="111" textAnchor="middle" fill={pale} fontSize="17" fontFamily="Georgia,serif">She</text>
-        <text x="78" y="151" fill={pale} fontSize="12">Maria likes reading.</text>
-        <text x="78" y="170" fill={stroke} fontSize="12">She likes reading.</text>
-        <circle cx="330" cy="29" r="4" fill={coral} />
-        <path d="M334 185v12m-5-5 5 5 5-5" stroke={stroke} strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+      <svg className={artworkClass} viewBox="0 0 400 220" fill="none" role="img" aria-label="Adjectives describing a bright yellow kite">
+        <rect x="39" y="37" width="322" height="146" rx="14" fill={panel} stroke={border} strokeWidth="1.6" />
+        <text x="62" y="65" fill={stroke} fontSize="10" letterSpacing="2">DESCRIBE THE NOUN</text>
+        <path d="M62 79h276" stroke={border} strokeWidth="1.4" />
+        <path d="m115 102 30 25-30 27-30-27 30-25Z" fill="rgba(237,182,92,.16)" stroke={gold} strokeWidth="2.5" strokeLinejoin="round" />
+        <path d="m115 154 4 9-8 8 9-2 7 9 1-11 9-6-11-1-4-9" stroke={stroke} strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M145 127h27" stroke={stroke} strokeWidth="1.5" strokeDasharray="3 4" />
+        <text x="190" y="112" fill={pale} fontSize="17" fontFamily="Georgia,serif">a</text>
+        <rect x="205" y="91" width="112" height="30" rx="8" fill="rgba(101,208,193,.13)" stroke={stroke} />
+        <text x="261" y="111" textAnchor="middle" fill={stroke} fontSize="15" fontWeight="600">bright</text>
+        <text x="190" y="149" fill={pale} fontSize="17" fontFamily="Georgia,serif">kite</text>
+        <path d="M219 157h98" stroke={border} strokeWidth="1.3" />
+        <text x="261" y="174" textAnchor="middle" fill={gold} fontSize="10" letterSpacing="1.4">ADJECTIVE</text>
+        <circle cx="335" cy="27" r="4" fill={coral} />
+      </svg>
+    );
+  }
+
+  if (art === "adverbs") {
+    return (
+      <svg className={artworkClass} viewBox="0 0 400 220" fill="none" role="img" aria-label="Adverb quickly adding detail to the action runs">
+        <rect x="39" y="37" width="322" height="146" rx="14" fill={panel} stroke={border} strokeWidth="1.6" />
+        <text x="62" y="65" fill={stroke} fontSize="10" letterSpacing="2">ADD DETAIL TO THE ACTION</text>
+        <path d="M62 79h276" stroke={border} strokeWidth="1.4" />
+        <path d="M77 111h43m-32 13h31m-42 13h37" stroke={coral} strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="139" cy="111" r="9" fill={gold} />
+        <path d="m133 125-11 23m17-20 17 17m-26-15-15 16m18-14 3 25" stroke={pale} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="m139 102 9-11 3 12m-14-1 12-1" stroke={pale} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M181 127h25m-7-7 7 7-7 7" stroke={stroke} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x="219" y="91" width="112" height="31" rx="8" fill="rgba(101,208,193,.13)" stroke={stroke} />
+        <text x="275" y="111" textAnchor="middle" fill={stroke} fontSize="15" fontWeight="600">quickly</text>
+        <text x="219" y="151" fill={pale} fontSize="18" fontFamily="Georgia,serif">runs</text>
+        <path d="M219 159h112" stroke={border} strokeWidth="1.3" />
+        <text x="275" y="174" textAnchor="middle" fill={gold} fontSize="10" letterSpacing="1.4">ADVERB</text>
+        <circle cx="337" cy="27" r="4" fill={coral} />
       </svg>
     );
   }

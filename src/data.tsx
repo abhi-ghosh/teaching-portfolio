@@ -11,7 +11,8 @@ export type LessonArt =
   | "chemistry"
   | "circuit"
   | "quadratic"
-  | "pronouns";
+  | "adjectives"
+  | "adverbs";
 
 export type Lesson = {
   number: string;
@@ -286,14 +287,26 @@ export const siteData = {
     {
       number: "08",
       subject: "ENGLISH",
-      title: "Pronouns",
+      title: "Adjectives",
       description:
-        "Explore how pronouns replace nouns and help sentences sound clear and connected.",
-      art: "pronouns",
+        "Learn how adjectives describe nouns and make sentences more vivid, precise and interesting.",
+      art: "adjectives",
       category: "Language",
       status: "coming-soon",
       statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("English pronouns lesson"),
+      videoUrl: youtubeSearch("English adjectives lesson for students"),
+    },
+    {
+      number: "09",
+      subject: "ENGLISH",
+      title: "Adverbs",
+      description:
+        "Explore how adverbs describe actions and add detail about how, when or where something happens.",
+      art: "adverbs",
+      category: "Language",
+      status: "coming-soon",
+      statusLabel: "Coming soon",
+      videoUrl: youtubeSearch("English adverbs lesson for students"),
     },
   ] satisfies Lesson[],
   lessonPlans: [
@@ -341,8 +354,14 @@ export const siteData = {
     },
     {
       subject: "ENGLISH",
-      title: "Pronouns",
-      detail: "Lesson outline and learning check",
+      title: "Adjectives",
+      detail: "Lesson outline, descriptive vocabulary and guided practice",
+      progress: "pending",
+    },
+    {
+      subject: "ENGLISH",
+      title: "Adverbs",
+      detail: "Lesson outline, action words and sentence-building practice",
       progress: "pending",
     },
   ] as LessonPlan[],
@@ -514,6 +533,15 @@ export const siteData = {
       stack: ["Next.js", "WebSockets", "TypeScript", "Vitest"],
       href: "https://patient-sync-tan.vercel.app",
       linkLabel: "View live demo",
+    },
+    {
+      name: "LinkDefender",
+      category: "BROWSER SECURITY EXTENSION",
+      description:
+        "A browser extension that uses the VirusTotal API to help assess suspicious URLs and give users more context before visiting potentially unsafe links.",
+      stack: ["TypeScript", "Browser Extension APIs", "VirusTotal API"],
+      href: "https://github.com/abhi-ghosh/LinkDefender",
+      linkLabel: "View source code",
     },
     {
       name: "Little Lemon",

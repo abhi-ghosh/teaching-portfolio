@@ -10,7 +10,8 @@ const artBackgrounds: Record<string, string> = {
   circuit: "bg-[#174440]",
   chemistry: "bg-[#50302d]",
   quadratic: "bg-[#213b50]",
-  pronouns: "bg-[#3d304b]",
+  adjectives: "bg-[#3d304b]",
+  adverbs: "bg-[#344550]",
   scratch: "bg-[#3a422b]",
   python: "bg-[#29384b]",
   javascript: "bg-[#303a2d]",
@@ -78,11 +79,18 @@ export function TeachingShowcase() {
                 {lessons.map((lesson, index) => (
                   <Reveal key={lesson.number} delay={index * 0.045}>
                     <a
-                      className="group flex h-full min-w-0 flex-col overflow-hidden rounded-[17px] border border-line-strong bg-[#132b31] text-copy transition duration-300 hover:-translate-y-1 hover:border-mint/55 hover:shadow-[0_20px_55px_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mint"
-                      href={lesson.videoUrl}
+                      className={`group flex h-full min-w-0 flex-col overflow-hidden
+                        rounded-[17px] border border-line-strong bg-[#132b31] text-copy
+                        transition duration-300 hover:-translate-y-1 hover:border-mint/55
+                        hover:shadow-[0_20px_55px_rgba(0,0,0,0.2)] focus-visible:outline-2
+                        focus-visible:outline-offset-4 focus-visible:outline-mint
+                        ${lesson.status === "coming-soon" ? "cursor-not-allowed" : ""}`}
+                      href={lesson.status === "coming-soon" ? undefined : lesson.videoUrl}
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`${lesson.title}, coming soon. Open related YouTube videos.`}
+                      aria-disabled={lesson.status === "coming-soon"}
+                      tabIndex={lesson.status === "coming-soon" ? -1 : 0}
                     >
                       {/* Artwork */}
                       <div
