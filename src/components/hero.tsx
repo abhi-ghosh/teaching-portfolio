@@ -154,7 +154,7 @@ export function Hero() {
                   </p>
 
                   <p className="text-[9px] text-muted sm:text-[10px]">
-                    MAKAUT · 2014–2018
+                    MAKAUT · JULY 2014 – JULY 2018
                   </p>
                 </div>
               </div>

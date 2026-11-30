@@ -1,5 +1,5 @@
 import { siteData } from "@/data";
-import { DownloadIcon } from "@/components/icons";
+import { ArrowUpRight } from "@/components/icons";
 import { Reveal } from "@/components/reveal";
 import { eyebrowClass, sectionSpacing, siteContainer } from "@/lib/styles";
 
@@ -45,14 +45,15 @@ export function LessonPlans() {
                 </h3>
                 <p className="mt-2 text-[10px] leading-[1.65] text-muted">{plan.detail}</p>
                 <div className="mt-auto pt-5">
-                  {plan.progress === "done" && plan.downloadUrl ? (
+                  {plan.progress === "done" && plan.viewUrl ? (
                     <a
                       className="inline-flex items-center gap-2 text-[10px] font-bold text-mint transition hover:text-copy"
-                      href={plan.downloadUrl}
-                      download={plan.downloadFilename}
+                      href={plan.viewUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
                       {siteData.ui.downloadLessonPlan}
-                      <DownloadIcon size={16} />
+                      <ArrowUpRight size={16} />
                     </a>
                   ) : (
                     <span className="text-[9px] font-semibold text-subtle">{siteData.ui.resourceBeingPrepared}</span>

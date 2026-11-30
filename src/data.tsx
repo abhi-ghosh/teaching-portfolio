@@ -31,8 +31,24 @@ export type LessonPlan = {
   title: string;
   detail: string;
   progress: "pending" | "done";
-  downloadUrl?: string;
-  downloadFilename?: string;
+  viewUrl?: string;
+};
+
+export type Graduation = {
+  label: string;
+  title: string;
+  field: string;
+  institution: string;
+  university: string;
+  abbreviation: string;
+  period: string;
+  status: string;
+  classification: string;
+  description: string;
+  subjectGroups: {
+    title: string;
+    subjects: string[];
+  }[];
 };
 
 export type Credential = {
@@ -82,10 +98,10 @@ export const siteData = {
     completedStatus: "COMPLETED",
     inProgressStatus: "IN PROGRESS",
     progressLabel: "Progress",
-    readyToDownload: "Ready to download",
+    readyToDownload: "Ready to view",
     inDevelopment: "In development",
     resourceBeingPrepared: "Resource being prepared",
-    downloadLessonPlan: "Download lesson plan",
+    downloadLessonPlan: "View lesson plan",
     verifyCredential: "Verify credential",
     viewCertificate: "View certificate",
     jobSimulationDisclaimer: "JOB SIMULATION · NOT A PROFESSIONAL CERTIFICATION",
@@ -143,15 +159,15 @@ export const siteData = {
       title: "Thoughtful plans.",
       accent: "Clear learning.",
       description:
-        "Lesson outlines and classroom resources are in development. Download links will appear as each resource is completed and published.",
-      note: "Every resource is currently in development.",
+        "Explore the lesson plans accompanying my teaching demonstrations.",
+      note: "Some resources are currently in development.",
     },
     credentials: {
       eyebrow: "QUALIFICATIONS & PROFESSIONAL DEVELOPMENT",
       title: "Training from",
       accent: "trusted names.",
       description:
-        "A deliberate investment in educational technology, computing, software development and communication. Institution names are kept prominent so the depth of training is easy to scan.",
+        "A deliberate investment in engineering, educational technology, computing, software development and communication.",
       inProgressEyebrow: "CURRENTLY STUDYING",
       inProgressTitle: "Continuing the learning.",
     },
@@ -314,25 +330,29 @@ export const siteData = {
       subject: "COMPUTING",
       title: "Programming with Scratch",
       detail: "Planned lesson resource",
-      progress: "pending",
+      progress: "done",
+      viewUrl: "https://docs.google.com/document/d/1-v3quw5mfWskh7IyVoWzbXEvigjtjGJs/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "COMPUTING",
       title: "Python Foundations",
       detail: "Planned lesson resource",
-      progress: "pending",
+      progress: "done",
+      viewUrl: "https://docs.google.com/document/d/1r2BzS7G2zxiAUcLn3uYauL1HOodmI8lz/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "COMPUTING",
       title: "JavaScript Foundations",
       detail: "Planned lesson resource",
-      progress: "pending",
+      progress: "done",
+      viewUrl: "https://docs.google.com/document/d/12JelTti4QAiWnFadx__BJtTqvfqUezNy/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "COMPUTING",
       title: "Recursion in Programming",
       detail: "Planned lesson resource",
-      progress: "pending",
+      progress: "done",
+      viewUrl: "https://docs.google.com/document/d/12iESKbGc5I_JRM0KVeL4u5WsaQdH5z9d/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "CHEMISTRY",
@@ -365,6 +385,57 @@ export const siteData = {
       progress: "pending",
     },
   ] as LessonPlan[],
+  graduation: {
+    label: "ACADEMIC DISTINCTION",
+    title: "Bachelor of Technology",
+    field: "Food Technology",
+    institution: "Guru Nanak Institute of Technology",
+    university: "Maulana Abul Kalam Azad University of Technology",
+    abbreviation: "MAKAUT",
+    period: "JULY 2014 - JULY 2018",
+    status: "AWARDED",
+    classification: "Undergraduate Degree",
+    description:
+      "A multidisciplinary engineering education spanning chemistry, microbiology, biochemistry, food science and process engineering. The programme combined foundational sciences with applied study in food processing, preservation, quality control, instrumentation and computing.",
+    subjectGroups: [
+      {
+        title: "Foundational Sciences",
+        subjects: [
+          "Chemistry I & II",
+          "Physics I",
+          "Mathematics I & II",
+          "Engineering Thermodynamics & Fluid Mechanics",
+        ],
+      },
+      {
+        title: "Biological & Food Sciences",
+        subjects: [
+          "Food Microbiology",
+          "Chemistry of Food",
+          "Biochemistry & Nutrition",
+          "Microbial Technology & Food Biotechnology",
+        ],
+      },
+      {
+        title: "Food Engineering & Processing",
+        subjects: [
+          "Food Process Engineering",
+          "Food Process Technology I - IV",
+          "Principles of Food Preservation",
+          "Food Packaging Technology",
+        ],
+      },
+      {
+        title: "Computing & Technical Systems",
+        subjects: [
+          "Basic Computation & Principles of Computer Programming",
+          "Data Structure and Algorithm",
+          "Numerical Methods",
+          "Process Instrumentation and Control",
+        ],
+      },
+    ],
+  } satisfies Graduation,
   credentials: [
     {
       id: "ucsd-ct",
@@ -576,8 +647,8 @@ export const siteData = {
       description:
         "The portfolio you're viewing was designed and developed by me with Next.js, TypeScript, Tailwind CSS, Motion and Reicon.",
       stack: ["Next.js", "TypeScript", "Tailwind CSS", "Motion", "Reicon"],
-      href: "https://github.com/abhi-ghosh",
-      linkLabel: "See my GitHub",
+      href: "https://github.com/abhi-ghosh/teaching-portfolio",
+      linkLabel: "View source code",
     },
   ] as Project[],
   experience: [

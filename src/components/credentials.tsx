@@ -1,6 +1,7 @@
 import { siteData } from "@/data";
 import { ArrowUpRight, CheckIcon } from "@/components/icons";
 import { Reveal } from "@/components/reveal";
+import { GraduationCard } from "@/components/graduation-card";
 import { SectionHeading } from "@/components/section-heading";
 import { eyebrowClass, sectionSpacing, siteContainer } from "@/lib/styles";
 
@@ -29,6 +30,10 @@ export function Credentials() {
             description={siteData.sections.credentials.description}
             index="04"
           />
+        </Reveal>
+
+        <Reveal>
+          <GraduationCard />
         </Reveal>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">

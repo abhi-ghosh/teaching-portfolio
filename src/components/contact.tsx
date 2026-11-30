@@ -1,9 +1,43 @@
+"use client";
 import { siteData } from "@/data";
-import { ArrowUpRight, MailIcon } from "@/components/icons";
+import { CopyIcon, CheckIcon, MailIcon, ArrowUpRight } from "@/components/icons";
+import { useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/reveal";
 import { buttonOutlineClass, buttonPrimaryClass, eyebrowClass, sectionSpacing, siteContainer } from "@/lib/styles";
+import { AnimatePresence, motion } from "motion/react";
 
 export function Contact() {
+
+const [emailCopied, setEmailCopied] = useState(false);
+const copyTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+const handleCopyEmail = async () => {
+  try {
+    await navigator.clipboard.writeText(siteData.person.email);
+
+    setEmailCopied(true);
+
+    if (copyTimeout.current) {
+      clearTimeout(copyTimeout.current);
+    }
+
+    copyTimeout.current = setTimeout(() => {
+      setEmailCopied(false);
+      copyTimeout.current = null;
+    }, 2000);
+  } catch (error) {
+    console.error("Unable to copy email:", error);
+  }
+};
+
+useEffect(() => {
+  return () => {
+    if (copyTimeout.current) {
+      clearTimeout(copyTimeout.current);
+    }
+  };
+}, []);
+
   return (
     <section className={`${sectionSpacing} bg-[#0a2025]`} id="contact">
       <div className={siteContainer}>
@@ -27,14 +61,74 @@ export function Contact() {
             <span className="mb-2 block text-[9px] font-extrabold tracking-[0.16em] text-mint">
               {siteData.contact.emailLabel}
             </span>
-            <a
-              className="flex max-w-115 items-center justify-between gap-4 border-b border-line-strong pb-3 font-editorial text-[clamp(1.3rem,2.2vw,1.8rem)] text-copy transition hover:text-mint"
-              href={`mailto:${siteData.person.email}`}
+            <button
+              type="button"
+              onClick={handleCopyEmail}
+              aria-label={emailCopied ? "Email copied" : "Copy email address"}
+              className="group flex w-full max-w-115 items-center justify-between gap-4 border-0 border-b border-line-strong bg-transparent
+                p-0 pb-3 text-left font-editorial text-[clamp(1.3rem,2.2vw,1.8rem)] font-normal text-copy
+                transition-colors duration-200 ease-out hover:text-mint cursor-pointer"
             >
-              <span className="break-all">{siteData.person.email}</span>
-              <ArrowUpRight size={20} />
-            </a>
+              <span className="break-all font-editorial text-xl md:text-2xl lg:text-3xl">
+                {siteData.person.email}
+              </span>
 
+              <span className="relative inline-flex shrink-0">
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.span
+                    key={emailCopied ? "check" : "copy"}
+                    initial={{
+                      opacity: 0,
+                      scale: 0.6,
+                      rotate: emailCopied ? -35 : 20,
+                    }}
+                    animate={{
+                      opacity: 1,
+                      scale: 1,
+                      rotate: 0,
+                    }}
+                    exit={{
+                      opacity: 0,
+                      scale: 0.6,
+                    }}
+                    transition={{
+                      duration: 0.18,
+                      ease: "easeOut",
+                    }}
+                    className={`transition-colors duration-200 ${
+                      emailCopied
+                        ? "text-mint"
+                        : "text-copy group-hover:text-mint"
+                    }`}
+                  >
+                    {emailCopied ? (
+                      <CheckIcon size={20} />
+                    ) : (
+                      <CopyIcon size={20} />
+                    )}
+                  </motion.span>
+                </AnimatePresence>
+
+                <AnimatePresence>
+                  {emailCopied && (
+                    <motion.span
+                      role="status"
+                      aria-live="polite"
+                      initial={{ opacity: 0, y: 6, scale: 0.95 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 4, scale: 0.95 }}
+                      transition={{
+                        duration: 0.2,
+                        ease: "easeOut",
+                      }}
+                      className="absolute bottom-full right-0 z-20 mb-2 origin-bottom-right whitespace-nowrap rounded-md border border-line bg-surface px-2.5 py-1.5 font-sans text-[10px] font-medium tracking-normal text-mint shadow-lg"
+                    >
+                      Copied to clipboard
+                    </motion.span>
+                  )}
+                </AnimatePresence>
+              </span>
+            </button>
             <div className="mt-5 flex flex-wrap gap-2.5">
               <a
                 className={buttonPrimaryClass}
