@@ -653,11 +653,11 @@ export const siteData = {
   ] as Project[],
   experience: [
     {
-      role: "Part-time Tutor",
-      organization: "College years",
-      period: "During undergraduate studies",
+      role: "Private Tutor",
+      organization: "Self-employed (Informal tutoring)",
+      period: "April 2015 - March 2018",
       description:
-        "Provided part-time private tutoring during and after my undergraduate studies, helping students understand challenging concepts.",
+        "Provided informal private tutoring during my undergraduate studies, helping students understand challenging concepts.",
       type: "education",
     },
     {
