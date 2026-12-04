@@ -21,9 +21,10 @@ export type Lesson = {
   description: string;
   art: LessonArt;
   category: string;
-  status: "coming-soon";
-  statusLabel: string;
+  status: "coming-soon" | "available";
+  statusLabel?: string;
   videoUrl: string;
+  youtubeId?: string;
 };
 
 export type LessonPlan = {
@@ -222,9 +223,9 @@ export const siteData = {
         "A visual introduction to sequences, events and building a first interactive project.",
       art: "scratch",
       category: "Computing & programming",
-      status: "coming-soon",
-      statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("Scratch programming for beginners"),
+      status: "available",
+      videoUrl: "https://youtu.be/z7TpA5HALYM",
+      youtubeId: "z7TpA5HALYM"
     },
     {
       number: "02",
@@ -235,7 +236,7 @@ export const siteData = {
       art: "python",
       category: "Computing & programming",
       status: "coming-soon",
-      statusLabel: "Coming soon",
+      statusLabel: "",
       videoUrl: youtubeSearch("Python programming fundamentals for beginners"),
     },
     {
