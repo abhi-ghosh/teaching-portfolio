@@ -94,10 +94,6 @@ export function Hero() {
           {/* Portrait and education credential */}
           <div className="relative z-10 w-[min(370px,68%)]">
             <div className="rotate-2 rounded-[20px] border border-copy/25 bg-surface-soft p-3 shadow-[0_24px_80px_rgba(0,0,0,0.36)]">
-              <div className="flex items-center justify-between gap-2 px-1.5 pb-3 pt-1 text-[7px] font-extrabold tracking-[0.14em] text-[#8ea5a6] sm:text-[8px]">
-                <span>{siteData.ui.portraitProcessLabel}</span>
-                <span>{siteData.ui.portraitCounter}</span>
-              </div>
 
               <div className="relative aspect-[0.91] overflow-hidden rounded-xl bg-[#ffad00]">
                 <Image
@@ -162,7 +158,7 @@ export function Hero() {
           </div>
 
           {/* Curiosity floating note */}
-          <div className="absolute right-[1%] top-[10%] z-20 flex rotate-[-5deg] items-center gap-2.5 rounded-[13px] border border-line-strong bg-[#0c252b]/95 px-3.5 py-3 text-[10px] leading-snug text-[#d9e6e2] shadow-[0_18px_40px_rgba(0,0,0,0.2)] sm:right-0 sm:px-4">
+          <div className="absolute right-[1%] top-[30%] z-20 flex rotate-[-5deg] items-center gap-2.5 rounded-[13px] border border-line-strong bg-[#0c252b]/95 px-3.5 py-3 text-[10px] leading-snug text-[#d9e6e2] shadow-[0_18px_40px_rgba(0,0,0,0.2)] sm:right-0 sm:px-4">
             <span className="text-[22px] text-coral">✳</span>
             <span>
               {siteData.ui.curiosityNote}
@@ -173,15 +169,34 @@ export function Hero() {
             </span>
           </div>
 
-          {/* Clarity floating note */}
-          <div className="absolute right-[-2%] top-[55%] z-20 flex rotate-[4deg] items-center gap-2.5 rounded-[13px] border border-line-strong bg-[#0c252b]/95 px-3.5 py-3 text-[10px] leading-snug text-[#d9e6e2] shadow-[0_18px_40px_rgba(0,0,0,0.2)] sm:right-[-1%]">
-            <span className="font-editorial text-[27px] text-mint">∑</span>
+          {/* English proficiency highlight */}
+          <div
+            className="absolute left-[-2%] top-0 z-20 flex rotate-[-4deg] items-center gap-2 rounded-[11px] border border-mint/35 bg-[#0c252b]/95 px-3 py-2.5 shadow-[0_18px_40px_rgba(0,0,0,0.2)] sm:left-[-1%] sm:gap-3 sm:rounded-[13px] sm:px-4 sm:py-3"
+            aria-label="Duolingo English Test: 145 out of 160, CEFR C1"
+          >
+            <span className="font-editorial text-[20px] font-medium text-mint sm:text-[24px]">
+              C1
+            </span>
+
+            <span className="h-8 w-px bg-line-strong sm:h-9" />
+
             <span>
-              {siteData.ui.clarityNote}
-              <br />
-              <strong className="font-editorial text-[16px] font-medium text-copy">
-                {siteData.ui.clarityNoteAccent}
-              </strong>
+              <span className="block text-[7px] font-extrabold leading-normal tracking-[0.12em] text-mint sm:text-[8px] sm:tracking-[0.14em]">
+                <span className="block sm:inline">ENGLISH</span>
+                <span className="block sm:ml-1 sm:inline">PROFICIENCY</span>
+              </span>
+
+              <span className="mt-0.5 flex items-baseline gap-1.5">
+                <strong className="font-editorial text-[20px] font-medium leading-none text-copy sm:text-[23px]">
+                  145
+                </strong>
+
+                <span className="text-[8px] text-muted sm:text-[9px]">/ 160</span>
+              </span>
+
+              <span className="mt-0.5 block text-[7px] text-[#a9bdb5] sm:text-[8px]">
+                Duolingo English Test
+              </span>
             </span>
           </div>
 
