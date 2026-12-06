@@ -224,35 +224,11 @@ export const siteData = {
       art: "scratch",
       category: "Computing & programming",
       status: "available",
-      videoUrl: "https://youtu.be/z7TpA5HALYM",
-      youtubeId: "z7TpA5HALYM"
+      videoUrl: "https://youtu.be/HCxW28I46Fo",
+      youtubeId: "HCxW28I46Fo"
     },
     {
       number: "02",
-      subject: "COMPUTING",
-      title: "Python Foundations",
-      description:
-        "A gentle path from instructions and variables to writing readable Python programs.",
-      art: "python",
-      category: "Computing & programming",
-      status: "coming-soon",
-      statusLabel: "",
-      videoUrl: youtubeSearch("Python programming fundamentals for beginners"),
-    },
-    {
-      number: "03",
-      subject: "COMPUTING",
-      title: "JavaScript Foundations",
-      description:
-        "Explore variables, conditions and functions while learning how JavaScript brings interactive experiences to life.",
-      art: "javascript",
-      category: "Computing & programming",
-      status: "coming-soon",
-      statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("JavaScript fundamentals for beginners"),
-    },
-    {
-      number: "04",
       subject: "COMPUTING",
       title: "Recursion in Programming",
       description:
@@ -264,7 +240,7 @@ export const siteData = {
       videoUrl: youtubeSearch("recursion in programming explained"),
     },
     {
-      number: "05",
+      number: "03",
       subject: "CHEMISTRY",
       title: "Mole Concept & Molar Mass",
       description:
@@ -276,7 +252,7 @@ export const siteData = {
       videoUrl: youtubeSearch("mole concept and molar mass chemistry"),
     },
     {
-      number: "06",
+      number: "04",
       subject: "PHYSICS",
       title: "Ohm's Law",
       description:
@@ -288,7 +264,7 @@ export const siteData = {
       videoUrl: youtubeSearch("Ohm's law physics lesson"),
     },
     {
-      number: "07",
+      number: "05",
       subject: "MATHEMATICS",
       title: "The Quadratic Formula",
       description:
@@ -300,7 +276,7 @@ export const siteData = {
       videoUrl: youtubeSearch("quadratic formula mathematics lesson"),
     },
     {
-      number: "08",
+      number: "06",
       subject: "ENGLISH",
       title: "Adjectives",
       description:
@@ -311,18 +287,6 @@ export const siteData = {
       statusLabel: "Coming soon",
       videoUrl: youtubeSearch("English adjectives lesson for students"),
     },
-    {
-      number: "09",
-      subject: "ENGLISH",
-      title: "Adverbs",
-      description:
-        "Explore how adverbs describe actions and add detail about how, when or where something happens.",
-      art: "adverbs",
-      category: "Language",
-      status: "coming-soon",
-      statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("English adverbs lesson for students"),
-    },
   ] satisfies Lesson[],
   lessonPlans: [
     {
@@ -331,20 +295,6 @@ export const siteData = {
       detail: "Planned lesson resource",
       progress: "done",
       viewUrl: "https://docs.google.com/document/d/1-v3quw5mfWskh7IyVoWzbXEvigjtjGJs/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
-    },
-    {
-      subject: "COMPUTING",
-      title: "Python Foundations",
-      detail: "Planned lesson resource",
-      progress: "done",
-      viewUrl: "https://docs.google.com/document/d/1r2BzS7G2zxiAUcLn3uYauL1HOodmI8lz/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
-    },
-    {
-      subject: "COMPUTING",
-      title: "JavaScript Foundations",
-      detail: "Planned lesson resource",
-      progress: "done",
-      viewUrl: "https://docs.google.com/document/d/12JelTti4QAiWnFadx__BJtTqvfqUezNy/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "COMPUTING",
@@ -375,12 +325,6 @@ export const siteData = {
       subject: "ENGLISH",
       title: "Adjectives",
       detail: "Lesson outline, descriptive vocabulary and guided practice",
-      progress: "pending",
-    },
-    {
-      subject: "ENGLISH",
-      title: "Adverbs",
-      detail: "Lesson outline, action words and sentence-building practice",
       progress: "pending",
     },
   ] as LessonPlan[],
