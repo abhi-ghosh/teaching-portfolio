@@ -89,7 +89,9 @@ export function TeachingShowcase() {
 
                   <span className="text-[8px] tracking-[0.12em] text-subtle">
                     {String(lessons.length).padStart(2, "0")}{" "}
-                    {siteData.ui.topicCountSuffix}
+                    {lessons.length === 1
+                      ? "TOPIC"
+                      : siteData.ui.topicCountSuffix}
                   </span>
                 </div>
 
