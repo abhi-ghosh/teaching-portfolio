@@ -235,9 +235,9 @@ export const siteData = {
         "Understand how a function can call itself to solve a problem through smaller, repeatable steps.",
       art: "recursion",
       category: "Computing & programming",
-      status: "coming-soon",
-      statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("recursion in programming explained"),
+      status: "available",
+      videoUrl: "https://youtu.be/5mFb9yWdG8E",
+      youtubeId: "5mFb9yWdG8E"
     },
     {
       number: "03",
