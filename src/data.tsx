@@ -124,7 +124,7 @@ export const siteData = {
     jobsKru: "https://jobskru.com/profile/abhiwillteach",
     jobsDb: "https://th.jobsdb.com/profiles/abhijit-ghosh-p67jmjrk3c",
     developerPortfolio: "https://abhiwillcode.vercel.app/",
-    photo: "/images/abhijit-ghosh.webp",
+    photo: "/images/abhijit-ghosh-teacher.webp",
     introVideoId: "lc_tNq0pYVQ",
     introVideoUrl: "https://youtu.be/lc_tNq0pYVQ",
   },
