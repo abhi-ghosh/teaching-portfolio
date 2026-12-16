@@ -119,6 +119,7 @@ export const siteData = {
     location: "Kolkata, India",
     availability: "Open to international relocation",
     email: "a7ghosh@gmail.com",
+    lineId: "https://line.me/ti/p/bUNvyw8c4C",
     linkedin: "https://linkedin.com/in/abhiwillcode",
     github: "https://github.com/abhi-ghosh",
     jobsKru: "https://jobskru.com/profile/abhiwillteach",
@@ -220,7 +221,7 @@ export const siteData = {
       subject: "COMPUTING",
       title: "Programming with Scratch",
       description:
-        "A visual introduction to sequences, events and building a first interactive project.",
+        "A fun and visual introduction to programming basics with Scratch and understanding of fundamental concepts.",
       art: "scratch",
       category: "Computing & programming",
       status: "available",
@@ -244,12 +245,12 @@ export const siteData = {
       subject: "CHEMISTRY",
       title: "Mole Concept & Molar Mass",
       description:
-        "Make the mole a useful counting unit by connecting particles, quantities and mass.",
+        "Introduction to the mole concept, Avogadro's number and molar mass made simple with easy to understand explanations.",
       art: "chemistry",
       category: "Science & mathematics",
-      status: "coming-soon",
-      statusLabel: "Coming soon",
-      videoUrl: youtubeSearch("mole concept and molar mass chemistry"),
+      status: "available",
+      videoUrl: "https://youtu.be/K2AFKdnt2T4",
+      youtubeId: "K2AFKdnt2T4"
     },
     {
       number: "04",
@@ -307,7 +308,8 @@ export const siteData = {
       subject: "CHEMISTRY",
       title: "Mole Concept & Molar Mass",
       detail: "Lesson outline and worked examples",
-      progress: "pending",
+      progress: "done",
+      viewUrl: "https://docs.google.com/document/d/1C25enhrsp0VxKUoasYBYuidsrU7MSufj/edit?usp=sharing&ouid=113382315783235650114&rtpof=true&sd=true"
     },
     {
       subject: "PHYSICS",
@@ -633,6 +635,7 @@ export const siteData = {
     emailLabel: "EMAIL ME",
     linkedinLabel: "CONNECT ON LINKEDIN",
     sendEmailLabel: "Send an email",
+    lineLabel: "Connect on LINE",
     professionalProfilesLabel: "OTHER PROFESSIONAL PROFILES",
     professionalProfiles: [
       {

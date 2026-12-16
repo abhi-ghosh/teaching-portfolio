@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/reveal";
 import { buttonOutlineClass, buttonPrimaryClass, eyebrowClass, sectionSpacing, siteContainer } from "@/lib/styles";
 import { AnimatePresence, motion } from "motion/react";
+import Image from "next/image";
 
 export function Contact() {
 
@@ -138,6 +139,17 @@ useEffect(() => {
               >
                 {siteData.contact.linkedinLabel}
                 <ArrowUpRight size={16} />
+              </a>
+              <a className={buttonOutlineClass} href={siteData.person.lineId}
+                target="_blank" rel="noreferrer">
+                <Image
+                  src="/images/LINE_logo.webp"
+                  width={20}
+                  height={20}
+                  alt="LINE"
+                  className="mr-1.25 inline-block h-5 w-5 align-middle border-0"
+                />
+                {siteData.contact.lineLabel}
               </a>
               <a className={buttonOutlineClass} href={`mailto:${siteData.person.email}`}>
                 <MailIcon size={17} />
