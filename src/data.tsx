@@ -195,7 +195,7 @@ export const siteData = {
     headline: "Making complex ideas",
     accent: "click.",
     summary:
-      ", a technology and STEAM educator. My journey began in engineering: a B.Tech in Food Technology from Guru Nanak Institute of Technology (MAKAUT), built on chemistry, maths and physics. Then came tutoring, code, and a YouTube channel with 11M+ views, and I discovered my real spark is explaining things clearly. With a Duolingo English Test score of 145 (CEFR C1), I teach in confident English, and I make learning feel like play.",
+      ", a technology and STEAM educator. My background is in Food Technology, but my interests have taken me into tutoring, programming and video creation, with my YouTube channel reaching over 11 million views. I enjoy explaining tricky concepts, exploring new ideas and finding creative ways to make lessons engaging. I enjoy teaching different subjects, but I'll admit, Chemistry and Programming gets a little extra love from me. I teach in English (DET 145, CEFR C1).",
     primaryCta: "Watch my introduction",
   },
   focusAreas: [
@@ -205,15 +205,10 @@ export const siteData = {
   ],
   cvOptions: [
     {
-      label: "Download STEAM CV",
+      label: "Download CV",
       href: "/downloads/Abhijit_Ghosh_STEAM_CV.pdf",
       filename: "Abhijit_Ghosh_STEAM_CV.pdf",
-    },
-    {
-      label: "Download Science Teacher CV",
-      href: "/downloads/Abhijit_Ghosh_Science_Teacher_CV.pdf",
-      filename: "Abhijit_Ghosh_Science_Teacher_CV.pdf",
-    },
+    }
   ],
   lessons: [
     {
@@ -604,6 +599,14 @@ export const siteData = {
       description:
         "Provided informal private tutoring during my undergraduate studies, helping students understand challenging concepts.",
       type: "education",
+    },
+    {
+      role: "Independent Software Developer",
+      organization: "Self-employed",
+      period: "July 2025 - Present",
+      description:
+        "Designed, engineered and developed software projects and web applications using Next.js, React, Python, TypeScript and Tailwind CSS.",
+      type: "work",
     },
     {
       role: "Founder & Video Producer",
