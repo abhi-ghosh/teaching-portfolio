@@ -190,12 +190,26 @@ export const siteData = {
       languageEyebrow: "LANGUAGES",
     },
   },
-  hero: {
-    eyebrow: "SCIENCE · COMPUTING · HANDS-ON LEARNING",
-    headline: "Making complex ideas",
-    accent: "click.",
-    summary:
-      ", a technology and STEAM educator. My background is in Food Technology, but my interests have taken me into tutoring, programming and video creation, with my YouTube channel reaching over 11 million views. I enjoy explaining tricky concepts, exploring new ideas and finding creative ways to make lessons engaging. I enjoy teaching different subjects, but I'll admit, Chemistry and Programming gets a little extra love from me. I teach in English (DET 145, CEFR C1).",
+hero: {
+  eyebrow: "SCIENCE · COMPUTING · HANDS-ON LEARNING",
+  headline: "Making complex ideas",
+  accent: "click.",
+  summary:
+    ", a technology and STEAM educator with a background in Food Technology. I enjoy making complex ideas approachable through hands-on learning and creative explanations. I teach across several subjects, though Chemistry and Programming get a little extra love. I use technology to make learning engaging, and I teach in English (DET 145, CEFR C1).",
+  teachingLevels: [
+      {
+        level: "Primary School",
+        subjects: "Robotics, ICT, Mathematics and Science",
+      },
+      {
+        level: "Middle School",
+        subjects: "ICT, Mathematics and Science",
+      },
+      {
+        level: "High School",
+        subjects: "Chemistry and ICT",
+      },
+    ],
     primaryCta: "Watch my introduction",
   },
   focusAreas: [

@@ -7,7 +7,7 @@ import {
   buttonOutlineClass,
   buttonPrimaryClass,
   eyebrowClass,
-  siteContainer
+  siteContainer,
 } from "@/lib/styles";
 
 export function Hero() {
@@ -21,7 +21,9 @@ export function Hero() {
         className="pointer-events-none absolute -left-20 -top-80 size-162.5 rounded-full bg-[radial-gradient(circle,rgba(44,158,146,0.14),transparent_68%)]"
       />
 
-      <div className={`${siteContainer} grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.05fr_.95fr] lg:gap-14 xl:gap-20`}>
+      <div
+        className={`${siteContainer} grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.05fr_.95fr] lg:gap-14 xl:gap-20`}
+      >
         <div className="relative z-10">
           <Reveal>
             <div className={eyebrowClass}>
@@ -31,30 +33,49 @@ export function Hero() {
 
             <h1 className="mt-6 max-w-192.5 font-editorial text-[clamp(3.5rem,7.2vw,6.4rem)] font-medium leading-[1.1] tracking-[-0.065em] text-copy">
               {siteData.hero.headline}
-              <em className="font-normal ml-5 text-mint">
+              <em className="ml-5 font-normal text-mint">
                 {siteData.hero.accent}
               </em>
             </h1>
 
+            {/* Introduction */}
             <p className="mt-6 max-w-170 text-[clamp(15px,1.35vw,18px)] leading-[1.85] text-muted">
-              I&apos;m <span className="text-mint">{siteData.person.name}</span>{" "}
+              I&apos;m{" "}
+              <span className="text-mint">{siteData.person.name}</span>{" "}
               {siteData.hero.summary}
             </p>
 
-            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
-              {siteData.focusAreas.map((area, index) => (
-                <span
-                  key={area}
-                  className="inline-flex items-center gap-2 text-[10px] font-semibold text-[#c1d2cc]"
-                >
-                  <i className="font-mono text-[8px] not-italic text-mint">
-                    {String(index + 1).padStart(2, "0")}
-                  </i>
-                  {area}
-                </span>
-              ))}
+            {/* Teaching scope */}
+            <div className="mt-6 max-w-170">
+              <h2 className="mb-3 text-[9px] font-extrabold tracking-[0.17em] text-mint">
+                WHAT I TEACH
+              </h2>
+
+              <ul className="grid gap-2.5">
+                {siteData.hero.teachingLevels.map((item) => (
+                  <li
+                    key={item.level}
+                    className="flex items-start gap-3 text-[11px] leading-relaxed sm:text-[12px]"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="mt-[6px] size-1.5 shrink-0 rounded-full bg-mint"
+                    />
+
+                    <span>
+                      <strong className="font-semibold text-[#dfeae5]">
+                        {item.level}:
+                      </strong>{" "}
+                      <span className="text-muted">
+                        {item.subjects}
+                      </span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
+            {/* Call to action */}
             <div className="mt-7 flex flex-wrap gap-2.5">
               <a className={buttonPrimaryClass} href="#introduction">
                 <PlayIcon size={14} />
@@ -74,6 +95,7 @@ export function Hero() {
               ))}
             </div>
 
+            {/* Location and availability */}
             <div className="mt-6 flex flex-wrap items-center gap-2.5 text-[10px] text-muted">
               <span className="size-1.5 rounded-full bg-mint shadow-[0_0_0_4px_rgba(104,211,196,0.10)]" />
               <span>{siteData.person.location}</span>
@@ -94,7 +116,6 @@ export function Hero() {
           {/* Portrait and education credential */}
           <div className="relative z-10 w-[min(370px,68%)]">
             <div className="rotate-2 rounded-[20px] border border-copy/25 bg-surface-soft p-3 shadow-[0_24px_80px_rgba(0,0,0,0.36)]">
-
               <div className="relative aspect-[0.91] overflow-hidden rounded-xl bg-[#ffad00]">
                 <Image
                   src={siteData.person.photo}
@@ -123,7 +144,7 @@ export function Hero() {
             </div>
 
             {/* Education credential */}
-            <div className="relative rotate-2 z-30 mt-5 rounded-xl border border-line-strong bg-surface-soft/95 p-3.5 shadow-[0_16px_40px_rgba(0,0,0,0.25)] sm:p-4">
+            <div className="relative z-30 mt-5 rotate-2 rounded-xl border border-line-strong bg-surface-soft/95 p-3.5 shadow-[0_16px_40px_rgba(0,0,0,0.25)] sm:p-4">
               <div className="flex items-stretch gap-3.5">
                 <div className="flex shrink-0 items-center justify-center self-stretch rounded-lg bg-mint/10 px-3 font-editorial text-[15px] font-medium text-mint sm:px-3.5">
                   B.Tech
@@ -191,7 +212,9 @@ export function Hero() {
                   145
                 </strong>
 
-                <span className="text-[8px] text-muted sm:text-[9px]">/ 160</span>
+                <span className="text-[8px] text-muted sm:text-[9px]">
+                  / 160
+                </span>
               </span>
 
               <span className="mt-0.5 block text-[7px] text-[#a9bdb5] sm:text-[8px]">
